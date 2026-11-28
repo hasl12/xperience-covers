@@ -32,3 +32,6 @@ Po úpravě souboru přidejte do odkazu v Xperience verzi (`?v=2`), jinak se mů
 | Thriller | `thrillers` |
 | Válečný | `war` |
 | Western | `westerns` |
+| Sci-fi | `sci_fi` |
+| Špionážní | `spy` |
+| Romantická komedie | `romantic_comedy` |
